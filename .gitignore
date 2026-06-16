@@ -1,0 +1,17 @@
+
+__pycache__/
+
+.idea/
+data/
+hf_cache
+.vscode/
+
+*.txt
+
+dl/
+dataset/
+*.safetensors
+*.bin
+*.pt
+*.pkl
+*.h5
